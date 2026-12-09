@@ -16,7 +16,7 @@ export const Counter = ({ valor = 5 }) => {
 
     const reset = () => {
         console.log('Has hecho clic en el botón reset');
-        setcontador(contador = 0)
+        setcontador((contador) => contador = 0)
     };
 
     return (
