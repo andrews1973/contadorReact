@@ -218,3 +218,13 @@ h1 span {
   font-weight: bolder;
   color: blueviolet;
 }
+h2 {
+  font-weight: bolder;
+  margin-bottom: 2rem;
+  text-decoration: underline;
+}
+
+h2 span {
+  font-weight: bolder;
+  color: rgb(226, 61, 43);
+}
